@@ -1,0 +1,7 @@
+# Runtime deps for local dev / unit tests.
+# Inside a Databricks notebook, pyspark / dbutils / mlflow deploy client are provided
+# by the runtime — you don't pip install pyspark there.
+requests>=2.31
+pytest>=8.0
+markdown>=3.6
+sentence-transformers>=3.0   # only needed for the local-embedding fallback path
